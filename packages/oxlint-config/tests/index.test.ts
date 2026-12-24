@@ -2,7 +2,9 @@ import type { OxlintConfig } from 'oxlint';
 import { describe, expect, it } from 'vite-plus/test';
 import { defineConfig, defineOxlintConfig } from '../src/index.ts';
 import { defineConfig as defineMinimalConfig } from '@fullstacksjs/oxlint-minimal';
+import { effectCleanup } from '../src/modules/effectCleanup.ts';
 import { regex } from '../src/modules/regex.ts';
+import { sort } from '../src/modules/sort.ts';
 import { storybook } from '../src/modules/storybook.ts';
 import { tailwind } from '../src/modules/tailwind.ts';
 import { SelectorKind } from 'eslint-plugin-better-tailwindcss/api/types';
@@ -28,6 +30,7 @@ describe('defineConfig', () => {
       nextjs: false,
       nodejs: true,
       react: true,
+      sort: true,
       storybook: true,
       tailwind: { entryPoint: 'src/global.css' },
       vitest: true,
@@ -37,6 +40,8 @@ describe('defineConfig', () => {
     expect(extendsOf(defineConfig({ modules }))).toEqual([
       ...extendsOf(defineMinimalConfig({ modules })),
       regex(ctx),
+      effectCleanup(ctx),
+      sort(ctx),
       storybook(ctx),
       tailwind(ctx),
     ]);
