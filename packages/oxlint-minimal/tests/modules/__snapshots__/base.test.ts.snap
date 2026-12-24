@@ -10,10 +10,24 @@ exports[`base > should lint 'accessor-pairs' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'o' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 4,
     "message": "Setter is defined without a getter",
     "rule": "eslint(accessor-pairs)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 9,
+    "message": "Class 'C' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -45,7 +59,52 @@ exports[`base > should lint 'array-callback-return' 1`] = `
 ]
 `;
 
-exports[`base > should lint 'complexity' 1`] = `[]`;
+exports[`base > should lint 'complexity' 1`] = `
+[
+  {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 13,
+    "message": "Function 'bar' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 21,
+    "message": "Function 'baz' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 14,
+    "line": 21,
+    "message": "Parameter 'baz1' is declared but never used. Unused parameters should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 11,
+    "line": 22,
+    "message": "Variable 'baz2' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 25,
+    "message": "Function 'd' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+]
+`;
 
 exports[`base > should lint 'default-case-last' 1`] = `
 [
@@ -407,7 +466,24 @@ exports[`base > should lint 'func-name-matching' 1`] = `[]`;
 
 exports[`base > should lint 'func-names' 1`] = `[]`;
 
-exports[`base > should lint 'getter-return' 1`] = `[]`;
+exports[`base > should lint 'getter-return' 1`] = `
+[
+  {
+    "column": 7,
+    "line": 3,
+    "message": "Class 'Person' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 9,
+    "message": "Variable 'obj' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+]
+`;
 
 exports[`base > should lint 'grouped-accessor-pairs' 1`] = `[]`;
 
@@ -425,7 +501,31 @@ exports[`base > should lint 'guard-for-in' 1`] = `
 
 exports[`base > should lint 'max-depth' 1`] = `[]`;
 
-exports[`base > should lint 'max-lines-per-function' 1`] = `[]`;
+exports[`base > should lint 'max-lines-per-function' 1`] = `
+[
+  {
+    "column": 10,
+    "line": 4,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 11,
+    "line": 5,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 11,
+    "line": 12,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+]
+`;
 
 exports[`base > should lint 'max-nested-callbacks' 1`] = `
 [
@@ -528,6 +628,13 @@ exports[`base > should lint 'no-array-constructor' 1`] = `
   {
     "column": 5,
     "line": 3,
+    "message": "Variable 'arr' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 3,
     "message": "\`arr\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -573,17 +680,45 @@ exports[`base > should lint 'no-async-promise-executor' 1`] = `
     "severity": "warning",
   },
   {
+    "column": 7,
+    "line": 13,
+    "message": "Variable 'result' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 28,
     "line": 13,
     "message": "Promise executor functions should not be \`async\`.",
     "rule": "eslint(no-async-promise-executor)",
     "severity": "error",
   },
+  {
+    "column": 44,
+    "line": 13,
+    "message": "Parameter 'reject' is declared but never used. Unused parameters should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
 ]
 `;
 
 exports[`base > should lint 'no-await-in-loop' 1`] = `
 [
+  {
+    "column": 16,
+    "line": 3,
+    "message": "Function 'bad' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 13,
+    "line": 5,
+    "message": "Variable 'userRecord' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 26,
     "line": 5,
@@ -596,6 +731,13 @@ exports[`base > should lint 'no-await-in-loop' 1`] = `
 
 exports[`base > should lint 'no-caller' 1`] = `
 [
+  {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 13,
     "line": 8,
@@ -632,6 +774,13 @@ exports[`base > should lint 'no-case-declarations' 1`] = `
   {
     "column": 11,
     "line": 5,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 11,
+    "line": 5,
     "message": "\`x\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -641,6 +790,13 @@ exports[`base > should lint 'no-case-declarations' 1`] = `
     "line": 8,
     "message": "Unexpected lexical declaration in case block.",
     "rule": "eslint(no-case-declarations)",
+    "severity": "warning",
+  },
+  {
+    "column": 13,
+    "line": 8,
+    "message": "Variable 'y' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -658,10 +814,24 @@ exports[`base > should lint 'no-case-declarations' 1`] = `
     "severity": "error",
   },
   {
+    "column": 16,
+    "line": 11,
+    "message": "Function 'f' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 7,
     "line": 14,
     "message": "Unexpected lexical declaration in case block.",
     "rule": "eslint(no-case-declarations)",
+    "severity": "warning",
+  },
+  {
+    "column": 13,
+    "line": 14,
+    "message": "Class 'C' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
 ]
@@ -721,6 +891,13 @@ exports[`base > should lint 'no-constant-binary-expression' 1`] = `
     "line": 4,
     "message": "Unexpected constant nullishness on the left-hand side of a "??" expression",
     "rule": "eslint(no-constant-binary-expression)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 10,
+    "message": "Variable 'isEmpty' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -797,6 +974,13 @@ exports[`base > should lint 'no-constant-condition' 1`] = `
 exports[`base > should lint 'no-constructor-return' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Class 'C' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 19,
     "line": 4,
     "message": "Unexpected return statement in constructor.",
@@ -816,6 +1000,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'pattern1' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 3,
     "message": "Unexpected control character",
@@ -830,6 +1021,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'pattern2' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 4,
     "message": "Unexpected control character",
@@ -844,6 +1042,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 5,
+    "message": "Variable 'pattern3' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 5,
     "message": "Unexpected control character",
@@ -858,6 +1063,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 6,
+    "message": "Variable 'pattern4' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 6,
     "message": "Unexpected control character",
@@ -872,6 +1084,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 7,
+    "message": "Variable 'pattern5' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 7,
     "message": "Unexpected control character",
@@ -884,6 +1103,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 8,
+    "message": "Variable 'pattern6' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 16,
@@ -905,6 +1131,13 @@ exports[`base > should lint 'no-control-regex' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 9,
+    "message": "Variable 'pattern7' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 16,
@@ -926,6 +1159,20 @@ exports[`base > should lint 'no-control-regex' 1`] = `
 exports[`base > should lint 'no-debugger' 1`] = `
 [
   {
+    "column": 16,
+    "line": 3,
+    "message": "Function 'main' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 9,
+    "line": 5,
+    "message": "Variable 'result' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 3,
     "line": 6,
     "message": "\`debugger\` statement is not allowed",
@@ -937,6 +1184,13 @@ exports[`base > should lint 'no-debugger' 1`] = `
 
 exports[`base > should lint 'no-div-regex' 1`] = `
 [
+  {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'bar' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 25,
     "line": 3,
@@ -984,6 +1238,13 @@ exports[`base > should lint 'no-dupe-keys' 1`] = `
   },
   {
     "column": 5,
+    "line": 3,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
     "line": 4,
     "message": "Duplicate key 'bar'",
     "rule": "eslint(no-dupe-keys)",
@@ -1020,7 +1281,31 @@ exports[`base > should lint 'no-dupe-keys' 1`] = `
 ]
 `;
 
-exports[`base > should lint 'no-duplicate-imports' 1`] = `[]`;
+exports[`base > should lint 'no-duplicate-imports' 1`] = `
+[
+  {
+    "column": 10,
+    "line": 3,
+    "message": "Identifier 'merge' is imported but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 8,
+    "line": 4,
+    "message": "Identifier 'something' is imported but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 5,
+    "message": "Identifier 'find' is imported but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+]
+`;
 
 exports[`base > should lint 'no-empty' 1`] = `
 [
@@ -1126,6 +1411,13 @@ exports[`base > should lint 'no-empty-pattern' 1`] = `
 exports[`base > should lint 'no-empty-static-block' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Class 'Foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 4,
     "message": "Unexpected empty static blocks",
@@ -1143,6 +1435,20 @@ exports[`base > should lint 'no-eval' 1`] = `
     "message": "Split 'const' declarations into multiple statements.",
     "rule": "eslint(one-var)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'obj' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 3,
+    "line": 5,
+    "message": "Variable 'value' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 11,
@@ -1185,6 +1491,13 @@ exports[`base > should lint 'no-eval' 1`] = `
 exports[`base > should lint 'no-ex-assign' 1`] = `
 [
   {
+    "column": 10,
+    "line": 5,
+    "message": "Catch parameter 'e' is caught but never used. Unused caught errors should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 6,
     "message": "Do not assign to the exception parameter.",
@@ -1216,6 +1529,13 @@ exports[`base > should lint 'no-extend-native' 1`] = `
 exports[`base > should lint 'no-extra-bind' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 11,
     "line": 3,
     "message": "Unexpected unnamed function.",
@@ -1228,6 +1548,13 @@ exports[`base > should lint 'no-extra-bind' 1`] = `
     "message": "The function binding is unnecessary.",
     "rule": "eslint(no-extra-bind)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 7,
+    "message": "Variable 'z' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 4,
@@ -1377,17 +1704,38 @@ exports[`base > should lint 'no-inner-declarations' 1`] = `
     "rule": "eslint(no-inner-declarations)",
     "severity": "error",
   },
+  {
+    "column": 12,
+    "line": 4,
+    "message": "Function 'doSomethingElse' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
 ]
 `;
 
 exports[`base > should lint 'no-irregular-whitespace' 1`] = `
 [
   {
+    "column": 10,
+    "line": 4,
+    "message": "Function 'example' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 3,
     "line": 5,
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 5,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
 ]
 `;
@@ -1583,6 +1931,13 @@ exports[`base > should lint 'no-loss-of-precision' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 3,
     "message": "This number literal will lose precision at runtime.",
@@ -1775,6 +2130,13 @@ exports[`base > should lint 'no-multi-assign' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'a' is assigned a value but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 3,
     "message": "Do not use chained assignment",
@@ -1789,11 +2151,25 @@ exports[`base > should lint 'no-multi-assign' 1`] = `
     "severity": "error",
   },
   {
+    "column": 7,
+    "line": 5,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 13,
     "line": 5,
     "message": "Do not use chained assignment",
     "rule": "eslint(no-multi-assign)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 7,
+    "message": "Variable 'd' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -1808,6 +2184,13 @@ exports[`base > should lint 'no-multi-assign' 1`] = `
     "message": "Do not use chained assignment",
     "rule": "eslint(no-multi-assign)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 11,
+    "message": "Class 'Foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 9,
@@ -1834,6 +2217,13 @@ exports[`base > should lint 'no-multi-str' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 17,
@@ -1879,6 +2269,13 @@ exports[`base > should lint 'no-new-func' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 13,
@@ -1965,6 +2362,13 @@ exports[`base > should lint 'no-new-func' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 8,
+    "message": "Variable 'f' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 8,
     "message": "Using \`new Function\` or \`Function\` is not allowed.",
@@ -1976,6 +2380,13 @@ exports[`base > should lint 'no-new-func' 1`] = `
 
 exports[`base > should lint 'no-new-native-nonconstructor' 1`] = `
 [
+  {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 5,
     "line": 4,
@@ -1996,6 +2407,13 @@ exports[`base > should lint 'no-new-native-nonconstructor' 1`] = `
     "message": "\`Symbol\` is not a constructor",
     "rule": "eslint(no-new-wrappers)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 7,
+    "message": "Variable 'result' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2024,6 +2442,13 @@ exports[`base > should lint 'no-new-wrappers' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'stringObject' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 20,
     "line": 3,
     "message": "Do not use \`String\` as a constructor",
@@ -2036,6 +2461,13 @@ exports[`base > should lint 'no-new-wrappers' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'numberObject' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 20,
@@ -2052,6 +2484,13 @@ exports[`base > should lint 'no-new-wrappers' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 5,
+    "message": "Variable 'booleanObject' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 21,
     "line": 5,
     "message": "Do not use \`Boolean\` as a constructor",
@@ -2064,6 +2503,13 @@ exports[`base > should lint 'no-new-wrappers' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 6,
+    "message": "Variable 'symbolObject' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 20,
@@ -2087,6 +2533,13 @@ exports[`base > should lint 'no-nonoctal-decimal-escape' 1`] = `
   {
     "column": 5,
     "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 3,
     "message": "\`x\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2097,6 +2550,13 @@ exports[`base > should lint 'no-nonoctal-decimal-escape' 1`] = `
     "message": "Don't use '\\8' escape sequence.",
     "rule": "eslint(no-nonoctal-decimal-escape)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'y' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2120,6 +2580,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
   {
     "column": 5,
     "line": 3,
+    "message": "Variable 'math' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 3,
     "message": "\`math\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2130,6 +2597,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
     "message": "\`Math\` is not a function and cannot be called",
     "rule": "eslint(no-obj-calls)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'newMath' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2148,6 +2622,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
   {
     "column": 5,
     "line": 6,
+    "message": "Variable 'json' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 6,
     "message": "\`json\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2158,6 +2639,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
     "message": "\`JSON\` is not a function and cannot be called",
     "rule": "eslint(no-obj-calls)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 7,
+    "message": "Variable 'newJson' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2176,6 +2664,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
   {
     "column": 5,
     "line": 9,
+    "message": "Variable 'atomics' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 9,
     "message": "\`atomics\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2186,6 +2681,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
     "message": "\`Atomics\` is not a function and cannot be called",
     "rule": "eslint(no-obj-calls)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 10,
+    "message": "Variable 'newAtomics' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2204,6 +2706,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
   {
     "column": 5,
     "line": 12,
+    "message": "Variable 'intl' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 12,
     "message": "\`intl\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2214,6 +2723,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
     "message": "\`Intl\` is not a function and cannot be called",
     "rule": "eslint(no-obj-calls)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 13,
+    "message": "Variable 'newIntl' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2232,6 +2748,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
   {
     "column": 5,
     "line": 15,
+    "message": "Variable 'reflect' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 15,
     "message": "\`reflect\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -2242,6 +2765,13 @@ exports[`base > should lint 'no-obj-calls' 1`] = `
     "message": "\`Reflect\` is not a function and cannot be called",
     "rule": "eslint(no-obj-calls)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 16,
+    "message": "Variable 'newReflect' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -2296,6 +2826,13 @@ exports[`base > should lint 'no-plusplus' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is assigned a value but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 12,
     "line": 3,
     "message": "Unary operator '++' used.",
@@ -2324,6 +2861,13 @@ exports[`base > should lint 'no-plusplus' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'y' is assigned a value but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 12,
     "line": 4,
     "message": "Unary operator '--' used.",
@@ -2348,6 +2892,13 @@ exports[`base > should lint 'no-proto' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 9,
@@ -2397,6 +2948,13 @@ exports[`base > should lint 'no-regex-spaces' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 're' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 14,
     "line": 3,
     "message": "Multiple consecutive spaces are hard to count.",
@@ -2421,6 +2979,13 @@ exports[`base > should lint 'no-return-assign' 1`] = `
     "message": "Expected expression to be used",
     "rule": "eslint(no-unused-expressions)",
     "severity": "error",
+  },
+  {
+    "column": 10,
+    "line": 4,
+    "message": "Function 'x' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 16,
@@ -2597,6 +3162,13 @@ exports[`base > should lint 'no-sequences' 1`] = `
     "severity": "error",
   },
   {
+    "column": 7,
+    "line": 8,
+    "message": "Variable 'fn' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 32,
     "line": 8,
     "message": "Unexpected use of comma operator",
@@ -2629,6 +3201,20 @@ exports[`base > should lint 'no-shadow' 1`] = `
   },
   {
     "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 4,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
     "line": 5,
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
@@ -2640,6 +3226,13 @@ exports[`base > should lint 'no-shadow' 1`] = `
     "message": "'x' is already declared in the upper scope.",
     "rule": "eslint(no-shadow)",
     "severity": "error",
+  },
+  {
+    "column": 9,
+    "line": 5,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
 ]
 `;
@@ -2656,6 +3249,13 @@ exports[`base > should lint 'no-sparse-arrays' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'items' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 14,
     "line": 3,
     "message": "Unexpected comma in middle of array",
@@ -2668,6 +3268,13 @@ exports[`base > should lint 'no-sparse-arrays' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 5,
+    "message": "Variable 'colors' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 22,
@@ -2771,6 +3378,13 @@ exports[`base > should lint 'no-unexpected-multiline' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 1,
     "line": 4,
     "message": "Unexpected newline between function name and open parenthesis of function call",
@@ -2865,10 +3479,24 @@ exports[`base > should lint 'no-unmodified-loop-condition' 1`] = `
 exports[`base > should lint 'no-unneeded-ternary' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'isYes' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 15,
     "line": 3,
     "message": "Unnecessary use of boolean literals in conditional expression",
     "rule": "eslint(no-unneeded-ternary)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 4,
+    "message": "Variable 'isNo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -2883,6 +3511,13 @@ exports[`base > should lint 'no-unneeded-ternary' 1`] = `
 
 exports[`base > should lint 'no-unsafe-finally' 1`] = `
 [
+  {
+    "column": 13,
+    "line": 7,
+    "message": "Catch parameter 'err' is caught but never used. Unused caught errors should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 9,
     "line": 10,
@@ -2952,8 +3587,174 @@ exports[`base > should lint 'no-unused-expressions' 1`] = `
 ]
 `;
 
+exports[`base > should lint 'no-unused-vars' 1`] = `
+[
+  {
+    "column": 1,
+    "line": 9,
+    "message": "Unexpected var, use let or const instead.",
+    "rule": "eslint(no-var)",
+    "severity": "error",
+  },
+  {
+    "column": 1,
+    "line": 9,
+    "message": "All 'var' declarations must be at the top of the function scope.",
+    "rule": "eslint(vars-on-top)",
+    "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 9,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 1,
+    "line": 12,
+    "message": "Unexpected var, use let or const instead.",
+    "rule": "eslint(no-var)",
+    "severity": "error",
+  },
+  {
+    "column": 1,
+    "line": 12,
+    "message": "All 'var' declarations must be at the top of the function scope.",
+    "rule": "eslint(vars-on-top)",
+    "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 12,
+    "message": "Variable 'y' is assigned a value but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 1,
+    "line": 16,
+    "message": "Unexpected var, use let or const instead.",
+    "rule": "eslint(no-var)",
+    "severity": "error",
+  },
+  {
+    "column": 1,
+    "line": 16,
+    "message": "All 'var' declarations must be at the top of the function scope.",
+    "rule": "eslint(vars-on-top)",
+    "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 16,
+    "message": "Variable 'z' is assigned a value but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 1,
+    "line": 17,
+    "message": "This assigned value is not used in subsequent statements.",
+    "rule": "eslint(no-useless-assignment)",
+    "severity": "error",
+  },
+  {
+    "column": 2,
+    "line": 20,
+    "message": "Unexpected unnamed function.",
+    "rule": "eslint(func-names)",
+    "severity": "error",
+  },
+  {
+    "column": 11,
+    "line": 20,
+    "message": "Parameter 'foo' is declared but never used. Unused parameters should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 25,
+    "message": "Function 'fact' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 32,
+    "message": "Function 'getY' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 16,
+    "line": 32,
+    "message": "'x' is already declared in the upper scope.",
+    "rule": "eslint(no-shadow)",
+    "severity": "error",
+  },
+  {
+    "column": 16,
+    "line": 32,
+    "message": "Parameter 'x' is declared but never used. Unused parameters should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 19,
+    "line": 32,
+    "message": "'y' is already declared in the upper scope.",
+    "rule": "eslint(no-shadow)",
+    "severity": "error",
+  },
+  {
+    "column": 6,
+    "line": 36,
+    "message": "Type alias 'A' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 6,
+    "line": 38,
+    "message": "Enum 'Color' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 1,
+    "line": 47,
+    "message": "Unexpected var, use let or const instead.",
+    "rule": "eslint(no-var)",
+    "severity": "error",
+  },
+  {
+    "column": 1,
+    "line": 47,
+    "message": "All 'var' declarations must be at the top of the function scope.",
+    "rule": "eslint(vars-on-top)",
+    "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 47,
+    "message": "Variable 'global_var' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+]
+`;
+
 exports[`base > should lint 'no-useless-assignment' 1`] = `
 [
+  {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'fn1' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 3,
     "line": 6,
@@ -2962,11 +3763,25 @@ exports[`base > should lint 'no-useless-assignment' 1`] = `
     "severity": "error",
   },
   {
+    "column": 10,
+    "line": 9,
+    "message": "Function 'fn2' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 12,
     "message": "This assigned value is not used in subsequent statements.",
     "rule": "eslint(no-useless-assignment)",
     "severity": "error",
+  },
+  {
+    "column": 10,
+    "line": 18,
+    "message": "Function 'fn3' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 5,
@@ -3040,10 +3855,24 @@ exports[`base > should lint 'no-useless-catch' 1`] = `
 exports[`base > should lint 'no-useless-computed-key' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 14,
     "line": 3,
     "message": "Unnecessarily computed property \`'0'\` found.",
     "rule": "eslint(no-useless-computed-key)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 4,
+    "message": "Variable 'b' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3054,6 +3883,13 @@ exports[`base > should lint 'no-useless-computed-key' 1`] = `
     "severity": "warning",
   },
   {
+    "column": 7,
+    "line": 5,
+    "message": "Variable 'c' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 14,
     "line": 5,
     "message": "Unnecessarily computed property \`0\` found.",
@@ -3061,10 +3897,24 @@ exports[`base > should lint 'no-useless-computed-key' 1`] = `
     "severity": "warning",
   },
   {
+    "column": 7,
+    "line": 6,
+    "message": "Variable 'e' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 14,
     "line": 6,
     "message": "Unnecessarily computed property \`'x'\` found.",
     "rule": "eslint(no-useless-computed-key)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 8,
+    "message": "Class 'Foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3122,6 +3972,13 @@ exports[`base > should lint 'no-useless-concat' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 11,
     "line": 3,
     "message": "Unexpected string concatenation of literals.",
@@ -3159,6 +4016,13 @@ exports[`base > should lint 'no-useless-constructor' 1`] = `
     "line": 4,
     "message": "Empty constructors are unnecessary",
     "rule": "eslint(no-useless-constructor)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 7,
+    "message": "Class 'B' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3314,6 +4178,13 @@ exports[`base > should lint 'no-useless-rename' 1`] = `
   {
     "column": 17,
     "line": 3,
+    "message": "Identifier 'foo' is imported but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 17,
+    "line": 3,
     "message": "Do not rename import, export, or destructured assignments to the same name",
     "rule": "eslint(no-useless-rename)",
     "severity": "warning",
@@ -3323,6 +4194,13 @@ exports[`base > should lint 'no-useless-rename' 1`] = `
     "line": 4,
     "message": "Do not rename import, export, or destructured assignments to the same name",
     "rule": "eslint(no-useless-rename)",
+    "severity": "warning",
+  },
+  {
+    "column": 14,
+    "line": 4,
+    "message": "Variable 'bar' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3338,6 +4216,13 @@ exports[`base > should lint 'no-useless-rename' 1`] = `
 exports[`base > should lint 'no-useless-return' 1`] = `
 [
   {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 18,
     "line": 3,
     "message": "Unnecessary return statement.",
@@ -3345,10 +4230,24 @@ exports[`base > should lint 'no-useless-return' 1`] = `
     "severity": "warning",
   },
   {
+    "column": 10,
+    "line": 5,
+    "message": "Function 'bar' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 7,
     "message": "Unnecessary return statement.",
     "rule": "eslint(no-useless-return)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 10,
+    "message": "Function 'baz' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3371,11 +4270,25 @@ exports[`base > should lint 'no-var' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 1,
     "line": 4,
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 'CONFIG' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
 ]
 `;
@@ -3383,10 +4296,31 @@ exports[`base > should lint 'no-var' 1`] = `
 exports[`base > should lint 'no-warning-comments' 1`] = `
 [
   {
+    "column": 10,
+    "line": 4,
+    "message": "Function 'doSomething' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 1,
     "line": 6,
     "message": "Unexpected 'fixme' comment: FIXME: this is broken",
     "rule": "eslint(no-warning-comments)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 7,
+    "message": "Variable 'x' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 10,
+    "message": "Variable 'y' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -3401,6 +4335,13 @@ exports[`base > should lint 'no-warning-comments' 1`] = `
 
 exports[`base > should lint 'oxc/approx-constant' 1`] = `
 [
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'log10e' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 5,
     "line": 3,
@@ -3420,6 +4361,13 @@ exports[`base > should lint 'oxc/approx-constant' 1`] = `
 
 exports[`base > should lint 'oxc/bad-array-method-on-arguments' 1`] = `
 [
+  {
+    "column": 10,
+    "line": 6,
+    "message": "Function 'sum' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 10,
     "line": 7,
@@ -3774,6 +4722,13 @@ exports[`base > should lint 'oxc/erasing-op' 1`] = `
   {
     "column": 5,
     "line": 4,
+    "message": "Variable 'y' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 5,
+    "line": 4,
     "message": "\`y\` is never reassigned.",
     "rule": "eslint(prefer-const)",
     "severity": "warning",
@@ -3878,6 +4833,13 @@ exports[`base > should lint 'oxc/no-this-in-exported-function' 1`] = `
     "severity": "warning",
   },
   {
+    "column": 9,
+    "line": 12,
+    "message": "Variable 'self' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 16,
     "line": 12,
     "message": "\`this\` should not be used in exported functions",
@@ -3904,6 +4866,13 @@ exports[`base > should lint 'oxc/number-arg-out-of-range' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 4,
+    "message": "Variable 's_radix_64' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 18,
     "line": 4,
     "message": "Radix or precision arguments of number-related functions should not exceed the limit",
@@ -3918,6 +4887,13 @@ exports[`base > should lint 'oxc/number-arg-out-of-range' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 5,
+    "message": "Variable 's' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 5,
     "message": "Radix or precision arguments of number-related functions should not exceed the limit",
@@ -3930,6 +4906,13 @@ exports[`base > should lint 'oxc/number-arg-out-of-range' 1`] = `
 exports[`base > should lint 'oxc/only-used-in-recursion' 1`] = `
 [
   {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'test' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 15,
     "line": 3,
     "message": "Parameter \`onlyUsedInRecursion\` is only used in recursive calls",
@@ -3941,6 +4924,13 @@ exports[`base > should lint 'oxc/only-used-in-recursion' 1`] = `
 
 exports[`base > should lint 'oxc/uninvoked-array-callback' 1`] = `
 [
+  {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'list' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 27,
     "line": 3,
@@ -4020,10 +5010,31 @@ exports[`base > should lint 'prefer-const' 1`] = `
 exports[`base > should lint 'prefer-destructuring' 1`] = `
 [
   {
+    "column": 7,
+    "line": 4,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 7,
+    "message": "Variable 'qux' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 13,
     "line": 7,
     "message": "Use Object destructuring.",
     "rule": "eslint(prefer-destructuring)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 8,
+    "message": "Variable 'quux' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
     "severity": "warning",
   },
   {
@@ -4173,6 +5184,13 @@ exports[`base > should lint 'prefer-object-has-own' 1`] = `
     "message": "Disallow use of \`Object.prototype.hasOwnProperty.call()\` and prefer use of \`Object.hasOwn()\`.",
     "rule": "eslint(prefer-object-has-own)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 6,
+    "message": "Variable 'hasProperty' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 21,
@@ -4351,6 +5369,13 @@ exports[`base > should lint 'prefer-regex-literals' 1`] = `
 exports[`base > should lint 'prefer-rest-params' 1`] = `
 [
   {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 17,
     "line": 4,
     "message": "Use the rest parameters instead of \`arguments\`.",
@@ -4431,11 +5456,25 @@ exports[`base > should lint 'prefer-spread' 1`] = `
 exports[`base > should lint 'prefer-template' 1`] = `
 [
   {
+    "column": 7,
+    "line": 3,
+    "message": "Variable 'str' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 13,
     "line": 3,
     "message": "Unexpected string concatenation.",
     "rule": "eslint(prefer-template)",
     "severity": "error",
+  },
+  {
+    "column": 7,
+    "line": 4,
+    "message": "Variable 'str1' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 14,
@@ -4450,6 +5489,13 @@ exports[`base > should lint 'prefer-template' 1`] = `
 exports[`base > should lint 'preserve-caught-error' 1`] = `
 [
   {
+    "column": 10,
+    "line": 5,
+    "message": "Catch parameter 'err' is caught but never used. Unused caught errors should start with a '_'.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 6,
     "message": "There is no cause error attached to this new thrown error.",
@@ -4461,6 +5507,13 @@ exports[`base > should lint 'preserve-caught-error' 1`] = `
 
 exports[`base > should lint 'radix' 1`] = `
 [
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'num' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 5,
     "line": 3,
@@ -4483,6 +5536,13 @@ exports[`base > should lint 'require-await' 1`] = `
   {
     "column": 16,
     "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 16,
+    "line": 3,
     "message": "Async function has no \`await\` expression.",
     "rule": "eslint(require-await)",
     "severity": "error",
@@ -4492,6 +5552,13 @@ exports[`base > should lint 'require-await' 1`] = `
 
 exports[`base > should lint 'require-yield' 1`] = `
 [
+  {
+    "column": 11,
+    "line": 3,
+    "message": "Function 'foo' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
   {
     "column": 11,
     "line": 3,
@@ -4510,6 +5577,13 @@ exports[`base > should lint 'symbol-description' 1`] = `
     "message": "Unexpected var, use let or const instead.",
     "rule": "eslint(no-var)",
     "severity": "error",
+  },
+  {
+    "column": 5,
+    "line": 3,
+    "message": "Variable 'foo' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 11,
@@ -4592,6 +5666,13 @@ exports[`base > should lint 'use-isnan' 1`] = `
 exports[`base > should lint 'vars-on-top' 1`] = `
 [
   {
+    "column": 10,
+    "line": 3,
+    "message": "Function 'doSomething' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 4,
     "message": "Unexpected constant condition",
@@ -4613,6 +5694,13 @@ exports[`base > should lint 'vars-on-top' 1`] = `
     "severity": "error",
   },
   {
+    "column": 13,
+    "line": 5,
+    "message": "Variable 'first' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 5,
     "line": 7,
     "message": "Unexpected var, use let or const instead.",
@@ -4625,6 +5713,20 @@ exports[`base > should lint 'vars-on-top' 1`] = `
     "message": "All 'var' declarations must be at the top of the function scope.",
     "rule": "eslint(vars-on-top)",
     "severity": "error",
+  },
+  {
+    "column": 9,
+    "line": 7,
+    "message": "Variable 'second' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 10,
+    "line": 10,
+    "message": "Function 'doSomethingElse' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
   {
     "column": 10,
@@ -4662,6 +5764,20 @@ exports[`base > should lint 'vars-on-top' 1`] = `
     "severity": "error",
   },
   {
+    "column": 5,
+    "line": 15,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
+    "column": 7,
+    "line": 17,
+    "message": "Class 'C' is declared but never used.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 13,
     "line": 20,
     "message": "Unexpected var, use let or const instead.",
@@ -4683,6 +5799,13 @@ exports[`base > should lint 'vars-on-top' 1`] = `
     "severity": "error",
   },
   {
+    "column": 17,
+    "line": 20,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
+  },
+  {
     "column": 9,
     "line": 25,
     "message": "Unexpected var, use let or const instead.",
@@ -4702,6 +5825,13 @@ exports[`base > should lint 'vars-on-top' 1`] = `
     "message": "'a' is already declared in the upper scope.",
     "rule": "eslint(no-shadow)",
     "severity": "error",
+  },
+  {
+    "column": 13,
+    "line": 25,
+    "message": "Variable 'a' is declared but never used. Unused variables should match /^(?:_|[iI]gnored?)/.",
+    "rule": "eslint(no-unused-vars)",
+    "severity": "warning",
   },
 ]
 `;
