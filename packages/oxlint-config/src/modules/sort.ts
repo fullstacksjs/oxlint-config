@@ -23,6 +23,9 @@ export function sort(_ctx: Context): OxlintConfig {
   return {
     jsPlugins: [{ name: 'perfectionist', specifier: perfectionistPluginPath }],
     rules: {
+      'sort-imports': 'off',
+      'sort-keys': 'off',
+      'sort-vars': 'off',
       'perfectionist/sort-array-includes': 'warn',
       'perfectionist/sort-arrays': 'off',
       'perfectionist/sort-classes': 'off',

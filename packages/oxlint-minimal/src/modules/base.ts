@@ -172,9 +172,6 @@ export function base(ctx: Context): OxlintConfig {
       'require-await': ctx.untyped('error'), // replaced by typescript/require-await.
       'require-unicode-regexp': ctx.strict('warn'),
       'require-yield': 'error',
-      'sort-imports': 'off',
-      'sort-keys': 'off',
-      'sort-vars': 'off',
       'symbol-description': 'error',
       'unicode-bom': 'off',
       'use-isnan': 'error',
