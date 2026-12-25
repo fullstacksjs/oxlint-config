@@ -15,7 +15,6 @@ import type { TailwindOptions } from './types/tailwind.d.ts';
 export type { TailwindOptions };
 
 export interface ModuleConfig extends MinimalModuleConfig {
-  effectCleanup?: boolean;
   sort?: boolean;
   storybook?: boolean;
   /**
@@ -34,10 +33,9 @@ export const defineConfig: (config?: Config) => OxlintConfig = createPreset({
   modules: (ctx) => {
     const modules = ctx.modules as ModuleConfig;
     const storybookEnabled = modules.storybook ?? isPackageListedSync('storybook');
-    const effectCleanupEnabled = modules.effectCleanup ?? modules.react;
     return [
       regex(ctx),
-      ...(effectCleanupEnabled ? [effectCleanup(ctx)] : []),
+      ...(modules.react ? [effectCleanup(ctx)] : []),
       ...(modules.sort ? [sort(ctx)] : []),
       ...(storybookEnabled ? [storybook(ctx)] : []),
       ...(modules.tailwind ? [tailwind(ctx)] : []),

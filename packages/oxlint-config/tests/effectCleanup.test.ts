@@ -11,7 +11,7 @@ const oxlint = path.join(root, 'node_modules/.bin/oxlint');
 const fixture = path.resolve(import.meta.dirname, 'fixtures/EffectCleanup.tsx');
 
 function effectCleanupLayer(): OxlintConfig {
-  const layers = (defineConfig({ modules: { effectCleanup: true } }).extends ?? []) as OxlintConfig[];
+  const layers = (defineConfig({ modules: { react: true } }).extends ?? []) as OxlintConfig[];
   const layer = layers.find((l) => l.jsPlugins?.find((p) => typeof p === 'object' && p.name === 'react-web-api'));
   if (!layer) throw new Error('No layer enabling eslint-plugin-react-web-api.');
   return layer;
@@ -60,10 +60,8 @@ describe('react-web-api jsPlugin', () => {
     `);
   });
 
-  it('follows the react module unless modules.effectCleanup is set', () => {
+  it('follows the react module', () => {
     expect(isEnabled({ react: true })).toBe(true);
     expect(isEnabled({ react: false })).toBe(false);
-    expect(isEnabled({ react: true, effectCleanup: false })).toBe(false);
-    expect(isEnabled({ react: false, effectCleanup: true })).toBe(true);
   });
 });
