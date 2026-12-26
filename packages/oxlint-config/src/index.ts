@@ -5,7 +5,9 @@ import {
   type Config as MinimalConfig,
   type ModuleConfig as MinimalModuleConfig,
 } from '@fullstacksjs/oxlint-minimal/internal';
+import { effectCleanup } from './modules/effectCleanup.ts';
 import { regex } from './modules/regex.ts';
+import { sort } from './modules/sort.ts';
 import { storybook } from './modules/storybook.ts';
 import { tailwind } from './modules/tailwind.ts';
 import type { TailwindOptions } from './types/tailwind.d.ts';
@@ -13,6 +15,7 @@ import type { TailwindOptions } from './types/tailwind.d.ts';
 export type { TailwindOptions };
 
 export interface ModuleConfig extends MinimalModuleConfig {
+  sort?: boolean;
   storybook?: boolean;
   /**
    * Controls the better-tailwindcss plugin. Enabled by passing the Tailwind config paths.
@@ -30,7 +33,13 @@ export const defineConfig: (config?: Config) => OxlintConfig = createPreset({
   modules: (ctx) => {
     const modules = ctx.modules as ModuleConfig;
     const storybookEnabled = modules.storybook ?? isPackageListedSync('storybook');
-    return [regex(ctx), ...(storybookEnabled ? [storybook(ctx)] : []), ...(modules.tailwind ? [tailwind(ctx)] : [])];
+    return [
+      regex(ctx),
+      ...(modules.react ? [effectCleanup(ctx)] : []),
+      ...(modules.sort ? [sort(ctx)] : []),
+      ...(storybookEnabled ? [storybook(ctx)] : []),
+      ...(modules.tailwind ? [tailwind(ctx)] : []),
+    ];
   },
 });
 

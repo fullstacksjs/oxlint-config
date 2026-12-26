@@ -55,6 +55,7 @@ export default defineConfig({
     nextjs: true,
     vitest: true,
     jest: false,
+    sort: true,
     storybook: true,
     tailwind: { entryPoint: './src/global.css' },
   },
@@ -77,6 +78,20 @@ npm install -D oxlint-tsgolint
 Other Oxlint `options` (for example `typeCheck` or `maxWarnings`) are passed through to Oxlint.
 
 Storybook is enabled automatically when the `storybook` package is installed. Enable or disable it explicitly with `modules.storybook`.
+
+Effect cleanup ([`eslint-plugin-react-web-api`](https://github.com/Rel1cx/eslint-react)) is enabled with the `react` module. It reports
+timers, event listeners, observers, and fetches that an effect never cleans up.
+
+Sorting for imports, exports, and union types ([`eslint-plugin-perfectionist`](https://perfectionist.dev)) is disabled by default. Enable it with
+`modules.sort`:
+
+```ts
+export default defineConfig({
+  modules: {
+    sort: true,
+  },
+});
+```
 
 Tailwind CSS ([`eslint-plugin-better-tailwindcss`](https://github.com/schoero/eslint-plugin-better-tailwindcss)) is disabled by
 default. To enable it, specify the path to your Tailwind config in the module configuration:

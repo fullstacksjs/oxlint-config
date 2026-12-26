@@ -7,7 +7,8 @@
 Shared [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) config for FullstacksJS projects.
 
 This is the [`@fullstacksjs/oxlint-minimal`](https://www.npmjs.com/package/@fullstacksjs/oxlint-minimal) baseline plus the modules that need
-an Oxlint [jsPlugin](https://oxc.rs/docs/guide/usage/linter/plugins) (`eslint-plugin-regexp`, `eslint-plugin-storybook`, `eslint-plugin-better-tailwindcss`).
+an Oxlint [jsPlugin](https://oxc.rs/docs/guide/usage/linter/plugins) (`eslint-plugin-regexp`, `eslint-plugin-react-web-api`, `eslint-plugin-perfectionist`, `eslint-plugin-storybook`,
+`eslint-plugin-better-tailwindcss`).
 
 If you would rather stay on Oxlint's native path with no jsPlugins, use `@fullstacksjs/oxlint-minimal` instead.
 
@@ -33,6 +34,20 @@ Storybook is enabled automatically when the `storybook` package is installed. En
 export default defineConfig({
   modules: {
     storybook: true, // or false
+  },
+});
+```
+
+Effect cleanup ([`eslint-plugin-react-web-api`](https://github.com/Rel1cx/eslint-react)) is enabled with the `react` module. It reports
+timers, event listeners, observers, and fetches that an effect never cleans up.
+
+Sorting for imports, exports, and union types ([`eslint-plugin-perfectionist`](https://perfectionist.dev)) is disabled by default. Enable it with
+`modules.sort`:
+
+```ts
+export default defineConfig({
+  modules: {
+    sort: true,
   },
 });
 ```
